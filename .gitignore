@@ -1,0 +1,7 @@
+build/
+src/*.egg-info/
+pycache__/
+dist/
+logs/
+reports/
+.env
