@@ -1,9 +1,0 @@
-psutil>=5.9
-numpy>=1.23
-matplotlib>=3.6
-
-[dev]
-pytest>=7.0
-
-[gpu]
-nvidia-ml-py>=11.5
