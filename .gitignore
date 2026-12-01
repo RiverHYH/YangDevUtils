@@ -1,9 +1,0 @@
-build/*
-build/lib/
-build/lib/YangDevUtils
-src/*.egg-info/
-pycache__/
-dist/
-logs/
-reports/
-.env
