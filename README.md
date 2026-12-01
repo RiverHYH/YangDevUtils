@@ -37,14 +37,14 @@ The package does not need to be published on PyPI. With `pyproject.toml` in the
 repository root, pip can install it directly:
 
 ```bash
-pip install "git+https://github.com/<owner>/<repo>.git@v1.0.0"
+pip install "git+https://github.com/<owner>/<repo>.git@1.0.0"
 ```
 
 Alternatively, attach `dist/yangdevutils-1.0.0-py3-none-any.whl` to a GitHub
 Release and install it by URL (no git required on the target machine):
 
 ```bash
-pip install "https://github.com/<owner>/<repo>/releases/download/v1.0.0/yangdevutils-1.0.0-py3-none-any.whl"
+pip install "https://github.com/<owner>/<repo>/releases/download/1.0.0/yangdevutils-1.0.0-py3-none-any.whl"
 ```
 
 `pip install YangDevUtils` by bare name only works after publishing to PyPI.
